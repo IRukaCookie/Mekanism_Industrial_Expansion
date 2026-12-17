@@ -56,16 +56,16 @@ public final class TooltipOreDoublingMachine {
                 && module[4] && module[5] && module[6]) {
             return 5;
         }
-        if (!module[0] && !module[1] && !module[2]
-                && module[3] && module[4] && module[5] && module[6]) {
+
+        if (module[3] && module[4] && module[5] && module[6]) {
             return 4;
         }
-        if (!module[0] && !module[1] && !module[2] && !module[3]
-                && module[4] && module[5] && module[6]) {
+
+        if (module[4] && module[5] && module[6]) {
             return 3;
         }
-        if (!module[0] && !module[1] && !module[2] && !module[3]
-                && !module[4] && !module[5] && module[6]) {
+
+        if (module[6]) {
             return 2;
         }
 
