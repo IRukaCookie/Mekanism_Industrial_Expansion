@@ -12,11 +12,11 @@ public final class IEMenus {
             new ContainerTypeDeferredRegister(MekanismIE.MODID);
 
     public static final ContainerTypeRegistryObject<
-                MekanismTileContainer<TileEntityOreDoublingMachine>
-                > ORE_DOUBLING_MACHINE = MENUS.register(
-            "ore_doubling_machine",
-            TileEntityOreDoublingMachine.class
-    );
+            MekanismTileContainer<TileEntityOreDoublingMachine>
+            > ORE_DOUBLING_MACHINE = MENUS
+            .custom("ore_doubling_machine", TileEntityOreDoublingMachine.class)
+            .offset(50, 0)
+            .build();
 
     private IEMenus() {
     }
