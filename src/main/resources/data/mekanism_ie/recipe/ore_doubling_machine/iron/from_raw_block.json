@@ -1,46 +1,28 @@
 {
   "type": "mekanism_ie:ore_doubling",
   "item_input": {
-    "tag": "c:storage_blocks/raw_iron",
-    "count_by_multiplier": {
-      "1": 1,
-      "2": 1,
-      "3": 1,
-      "4": 1,
-      "5": 1
-    }
+    "tag": "c:storage_blocks/raw_iron"
   },
-  "chemical_input": {
-    "3": [
-      {
-        "chemical": "mekanism:oxygen",
-        "amount": 4
-      }
-    ],
-    "4": [
-      {
-        "chemical": "mekanism:hydrogen_chloride",
-        "amount": 4
-      },
-      {
-        "chemical": "mekanism:oxygen",
-        "amount": 48
-      }
-    ],
-    "5": [
-      {
-        "chemical": "mekanism:sulfuric_acid",
-        "amount": 2
-      },
-      {
-        "chemical": "mekanism:hydrogen_chloride",
-        "amount": 60
-      },
-      {
-        "chemical": "mekanism:oxygen",
-        "amount": 60
-      }
-    ]
+  "item_count_by_multiplier": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1
+  },
+  "chemical_input_by_multiplier": {
+    "3": {
+      "mekanism:oxygen": 4
+    },
+    "4": {
+      "mekanism:hydrogen_chloride": 4,
+      "mekanism:oxygen": 48
+    },
+    "5": {
+      "mekanism:sulfuric_acid": 2,
+      "mekanism:hydrogen_chloride": 60,
+      "mekanism:oxygen": 60
+    }
   },
   "output": {
     "id": "minecraft:iron_ingot",
