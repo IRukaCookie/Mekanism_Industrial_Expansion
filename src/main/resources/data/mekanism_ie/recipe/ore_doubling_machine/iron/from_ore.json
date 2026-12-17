@@ -10,6 +10,38 @@
       "5": 1
     }
   },
+  "chemical_input": {
+    "3": [
+      {
+        "chemical": "mekanism:oxygen",
+        "amount": 2
+      }
+    ],
+    "4": [
+      {
+        "chemical": "mekanism:hydrogen_chloride",
+        "amount": 2
+      },
+      {
+        "chemical": "mekanism:oxygen",
+        "amount": 8
+      }
+    ],
+    "5": [
+      {
+        "chemical": "mekanism:sulfuric_acid",
+        "amount": 1
+      },
+      {
+        "chemical": "mekanism:hydrogen_chloride",
+        "amount": 10
+      },
+      {
+        "chemical": "mekanism:oxygen",
+        "amount": 10
+      }
+    ]
+  },
   "output": {
     "id": "minecraft:iron_ingot",
     "count": 1
