@@ -1,7 +1,6 @@
 
 package cookie.mekanism_ie.common.tile.machine;
 
-import cookie.mekanism_ie.common.MekanismIE;
 import cookie.mekanism_ie.common.inventory.slot.ModuleInventorySlot;
 import cookie.mekanism_ie.common.registry.IEMachines;
 import mekanism.api.IContentsListener;
@@ -20,7 +19,6 @@ import mekanism.common.tile.component.config.ConfigInfo;
 import mekanism.common.tile.component.config.DataType;
 import mekanism.common.tile.prefab.TileEntityConfigurableMachine;
 import net.minecraft.core.BlockPos;
-import net.minecraft.core.Direction;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemStack;
@@ -113,6 +111,10 @@ public class TileEntityOreDoublingMachine extends TileEntityConfigurableMachine 
         return builder.build();
     }
 
+    private boolean hasOreDoublingRecipe(ItemStack stack) {
+        return true;
+    }
+
     @NotNull
     @Override
     protected IInventorySlotHolder getInitialInventory(
@@ -123,7 +125,7 @@ public class TileEntityOreDoublingMachine extends TileEntityConfigurableMachine 
 
         builder.addSlot(
                 inputSlot = InputInventorySlot.at(
-                        stack -> !stack.isEmpty(),
+                        this::hasOreDoublingRecipe,
                         listener,
                         20,
                         20

@@ -30,6 +30,8 @@ public class MekanismIE {
         IETabs.TABS.register(modEventBus);
         IEBlockEntities.BLOCK_ENTITIES.register(modEventBus);
         IEMenus.MENUS.register(modEventBus);
+        IERecipeTypes.RECIPE_TYPES.register(modEventBus);
+        IERecipeTypes.RECIPE_SERIALIZERS.register(modEventBus);
 
         modEventBus.addListener(this::commonSetup);
 
