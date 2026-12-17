@@ -1,0 +1,12 @@
+{
+  "mekanism_industrial_expansion": "Mekanism: Industrial Expansion",
+
+  "block.mekanism_ie.ore_doubling_machine": "鉱石倍化機",
+
+  "configuration.mekanism_ie.machines.maxEnergyCapacity": "最大エネルギー容量",
+  "configuration.mekanism_ie.machines.maxEnergyInput": "最大エネルギー入力速度",
+
+  "description.mekanism_ie.ore_doubling_machine": "鉱石を効率よく倍化する専用機械",
+
+  "gui.mekanism_ie.module": "モジュール"
+}

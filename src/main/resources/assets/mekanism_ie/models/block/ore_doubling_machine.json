@@ -1,0 +1,12 @@
+{
+	"parent": "mekanism:block/machine",
+	"textures": {
+		"sides": "mekanism_ie:block/ore_doubling_machine/right",
+		"front": "mekanism_ie:block/ore_doubling_machine/front",
+		"west": "mekanism_ie:block/ore_doubling_machine/right",
+		"east": "mekanism_ie:block/ore_doubling_machine/left",
+		"south": "mekanism_ie:block/ore_doubling_machine/back",
+		"up": "mekanism_ie:block/ore_doubling_machine/top",
+		"down": "mekanism:block/enrichment_chamber/bottom"
+	}
+}
