@@ -68,6 +68,7 @@ public final class TooltipOreDoublingMachine {
                 && !module[4] && !module[5] && module[6]) {
             return 2;
         }
+
         return 1;
     }
 }
