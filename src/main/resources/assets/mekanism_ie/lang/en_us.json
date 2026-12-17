@@ -1,0 +1,12 @@
+{
+  "mekanism_industrial_expansion": "Mekanism: Industrial Expansion",
+
+  "block.mekanism_ie.ore_doubling_machine": "Ore Doubling Machine",
+
+  "configuration.mekanism_ie.machines.maxEnergyCapacity": "Max Energy Capacity",
+  "configuration.mekanism_ie.machines.maxEnergyInput": "Max Energy Input",
+
+  "description.mekanism_ie.ore_doubling_machine": "A specialized machine for efficiently doubling ores.",
+
+  "gui.mekanism_ie.module": "Module"
+}

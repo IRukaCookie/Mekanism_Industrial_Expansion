@@ -1,0 +1,7 @@
+{
+	"parent": "mekanism_ie:block/ore_doubling_machine",
+	"textures": {
+		"front": "mekanism_ie:block/ore_doubling_machine/front_active",
+		"top": "mekanism_ie:block/ore_doubling_machine/top_active"
+	}
+}
