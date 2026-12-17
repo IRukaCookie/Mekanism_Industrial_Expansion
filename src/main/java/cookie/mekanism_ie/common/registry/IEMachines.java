@@ -28,14 +28,14 @@ public final class IEMachines {
                             Machine<TileEntityOreDoublingMachine>
                             >
                     >
-            > ORE_DOUBLING_MACHINE = BLOCKS.register(
+            > ORE_DOUBLING_MACHINE = BLOCKS.registerDetails(
             "ore_doubling_machine",
             () -> new BlockTileModel<>(
                     IEBlockTypes.ORE_DOUBLING_MACHINE,
                     properties -> properties
                             .mapColor(MapColor.METAL)
                             .strength(4.0F)
-            ),
-            (block, properties) -> new ItemBlockTooltip<>(block, false, properties)
+                            .requiresCorrectToolForDrops()
+            )
     );
 }

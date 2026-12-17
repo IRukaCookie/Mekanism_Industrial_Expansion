@@ -8,5 +8,7 @@
 
   "description.mekanism_ie.ore_doubling_machine": "鉱石を効率よく倍化する専用機械",
 
-  "gui.mekanism_ie.module": "モジュール"
+  "gui.mekanism_ie.module": "モジュール",
+
+  "tooltip.mekanism_ie.ore_doubling_multiplier": "倍率: %sx"
 }

@@ -8,5 +8,7 @@
 
   "description.mekanism_ie.ore_doubling_machine": "A specialized machine for efficiently doubling ores.",
 
-  "gui.mekanism_ie.module": "Module"
+  "gui.mekanism_ie.module": "Module",
+
+  "tooltip.mekanism_ie.ore_doubling_multiplier": "Multiplier: %sx"
 }
