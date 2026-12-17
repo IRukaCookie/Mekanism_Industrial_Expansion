@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mekanism_ie:ore_doubling_machine",
+          "functions": [
+            {
+              "function": "minecraft:copy_name",
+              "source": "block_entity"
+            },
+            {
+              "function": "minecraft:copy_components",
+              "source": "block_entity",
+              "include": [
+                "mekanism:owner",
+                "mekanism:redstone_control",
+                "mekanism:security",
+                "mekanism:upgrades",
+                "mekanism:energy",
+                "mekanism:items"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "random_sequence": "mekanism_ie:blocks/ore_doubling_machine"
+}
